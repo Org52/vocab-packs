@@ -22,15 +22,15 @@ Each pack file is one language: `{ "easy": [ … ], "medium": [ … ], … }`.
 3. Repo **Settings → Pages → Build and deployment → Deploy from a branch →
    Branch: `main`, Folder: `/ (root)` → Save.**
 4. After a minute your site is live at:
-   `https://YOUR-USERNAME.github.io/vocab-packs/`
-   Check it loads: open `https://YOUR-USERNAME.github.io/vocab-packs/manifest.json`.
+   `https://org52.github.io/vocab-packs/`
+   Check it loads: open `https://org52.github.io/vocab-packs/manifest.json`.
 
 ## Point the app at it
 
 In the app, edit **`app/src/main/java/com/vocabmaster/app/Packs.kt`**:
 
 ```kotlin
-const val BASE_URL = "https://YOUR-USERNAME.github.io/vocab-packs/"   // must end with /
+const val BASE_URL = "https://org52.github.io/vocab-packs/"   // must end with /
 ```
 
 Rebuild. In **Settings → Language packs** the app fetches `manifest.json`, shows each
