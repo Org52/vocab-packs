@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "words": 1076,
+      "file": "packs/en.json",
+      "bundled": true
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "words": 1076,
+      "file": "packs/es.json",
+      "bundled": false
+    },
+    {
+      "code": "ta",
+      "name": "Tamil",
+      "words": 81,
+      "file": "packs/ta.json",
+      "bundled": false
+    },
+    {
+      "code": "sa",
+      "name": "Sanskrit",
+      "words": 81,
+      "file": "packs/sa.json",
+      "bundled": false
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "words": 81,
+      "file": "packs/te.json",
+      "bundled": false
+    }
+  ]
+}
