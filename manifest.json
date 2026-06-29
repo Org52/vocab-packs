@@ -35,6 +35,13 @@
       "words": 81,
       "file": "packs/te.json",
       "bundled": false
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "words": 81,
+      "file": "packs/ml.json",
+      "bundled": false
     }
   ]
 }
